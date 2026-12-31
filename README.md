@@ -1,8 +1,8 @@
-# BlinkDelta
+# Screenshot Diff · BlinkDelta
 
 **Spot the pixels that moved.** Compare two equal-size screenshots and export a highlight map of the changes.
 
-[Download ZIP](https://github.com/vbqu/BlinkDelta/archive/refs/heads/main.zip) · [MIT](LICENSE) · Built by [vbqu](https://github.com/vbqu)
+[Download ZIP](https://github.com/vbqu/screenshot-diff/archive/refs/heads/main.zip) · [MIT](LICENSE) · Built by [vbqu](https://github.com/vbqu)
 
 ![BlinkDelta in a Chromium browser](preview.png)
 
